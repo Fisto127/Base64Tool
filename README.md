@@ -40,6 +40,6 @@ Run:
 
 ## Limitations
 
-No streaming support: Files are currently read into memory before encoding or decoding. Make sure sufficient memory is available for the input and output buffers, especially when working with large files.
+No streaming support: Make sure sufficient memory is available for the input and output buffers, especially when working with large files.
 
 File type detection is limited to the signatures currently supported by the tool. Unknown formats require manual extension input.
